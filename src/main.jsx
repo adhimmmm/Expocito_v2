@@ -6,6 +6,7 @@ import "./index.css";
 
 import HomePage from "./pages/HomePage.jsx";
 import GalleryPage from "./pages/GalleryPage.jsx";
+import BlogPage from "./pages/BlogPage.jsx";
 
 const router = createBrowserRouter([
   {
@@ -15,6 +16,10 @@ const router = createBrowserRouter([
   {
     path: "/gallery",
     element: <GalleryPage />
+  },
+  {
+    path: "/blog",
+    element: <BlogPage />
   }
 
 ]);
